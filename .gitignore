@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules
+/oh_modules
+
+# Build outputs
+/build
+/output
+/entry/build
+/widget/build
+.hvigor/outputs
+.hvigor/dependencyMap
+
+# IDE
+/.idea
+*.iml
+
+# Hvigor
+.hvigor/cache
+.hvigor/report
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+/local.properties
+*.lock
+
+# C++ native
+.cxx/
+*.o
+*.so
+
+# Python cache
+__pycache__/
+*.pyc

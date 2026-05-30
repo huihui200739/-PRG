@@ -1,0 +1,13 @@
+{
+  "app": {
+    "bundleName": "com.liferpg.harmonyos",
+    "vendor": "liferpg",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name",
+    "minAPIVersion": 12,
+    "targetAPIVersion": 24,
+    "apiReleaseType": "Release1"
+  }
+}

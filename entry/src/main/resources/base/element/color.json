@@ -1,0 +1,16 @@
+﻿{
+  "color": [
+    { "name": "start_window_background", "value": "#F2F3F8" },
+    { "name": "bg_page", "value": "#F2F3F8" },
+    { "name": "bg_surface", "value": "#FFFFFF" },
+    { "name": "brand_primary", "value": "#7C5AE8" },
+    { "name": "brand_secondary", "value": "#6366F1" },
+    { "name": "heal", "value": "#10B981" },
+    { "name": "reward", "value": "#F59E0B" },
+    { "name": "danger", "value": "#EF4444" },
+    { "name": "charm", "value": "#EC4899" },
+    { "name": "text_primary", "value": "#1E293B" },
+    { "name": "text_secondary", "value": "#64748B" },
+    { "name": "text_muted", "value": "#94A3B8" }
+  ]
+}

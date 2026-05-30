@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "人生RPG"
+    },
+    {
+      "name": "module_desc",
+      "value": "人生RPG — 游戏化任务管理"
+    }
+  ]
+}
